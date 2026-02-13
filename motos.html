@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motos — Get Your Bike</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+  <div class="noise"></div>
+  <header class="site-header site-header--nav">
+    <div class="logo">
+      <img src="assets/logo.jpg" alt="logo">
+      <div>
+        <span class="label">Miami Vice Rentals</span>
+        <h1>Get Your Bike</h1>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a class="active" href="motos.html">Motos</a>
+      <a href="reserver.html">Réserver</a>
+      <a href="paiement.html">Paiement</a>
+      <a href="contact.html">WhatsApp</a>
+    </nav>
+    <a class="cta" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h2>Choisis ta machine</h2>
+      <p>Chaque carte ci-dessous te permet de sélectionner la durée (1, 3, 7 ou 30 jours). Les prix se recalculent automatiquement.</p>
+    </section>
+
+    <section class="fleet fleet--selector">
+      <div class="fleet__grid">
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="assets/bikes/cruiser.jpg" alt="Midnight Cruiser">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Midnight Cruiser 750</h4>
+              <p>Position basse, couple et look full black. Livrée avec casque jet ou intégral.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durée</label>
+              <select>
+                <option value="1">1 jour</option>
+                <option value="3">3 jours</option>
+                <option value="7">7 jours</option>
+                <option value="30">30 jours</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>Livraison gratuite</li>
+              <li>Casque au choix + support téléphone</li>
+              <li>Assistance 24/7</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="assets/bikes/cbr.jpg" alt="Honda CBR">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Honda CBR Sport</h4>
+              <p>Lame affûtée pour rouler de nuit. Échappement inox, LED et commandes précises.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durée</label>
+              <select>
+                <option value="1">1 jour</option>
+                <option value="3">3 jours</option>
+                <option value="7">7 jours</option>
+                <option value="30">30 jours</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>Livraison incluse</li>
+              <li>Casque full face ou jet</li>
+              <li>Support téléphone + antivol</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="assets/bikes/ninja.jpg" alt="Kawasaki Ninja">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Kawasaki Ninja Lime</h4>
+              <p>ABS, keyless, livrée officielle. Idéale pour les virées twisty.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durée</label>
+              <select>
+                <option value="1">1 jour</option>
+                <option value="3">3 jours</option>
+                <option value="7">7 jours</option>
+                <option value="30">30 jours</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>ABS + keyless</li>
+              <li>Casque au choix &amp; support</li>
+              <li>Livraison gratuite</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h3>Tu as trouvé ta moto ?</h3>
+      <p>Étape suivante : choisis la livraison + le paiement sur la page Réserver.</p>
+      <div class="hero__actions" style="justify-content:center;">
+        <a class="btn btn--pink" href="reserver.html">Je réserve</a>
+        <a class="btn btn--ghost" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Get Your Bike · Bali</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

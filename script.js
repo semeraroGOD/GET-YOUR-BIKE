@@ -1,7 +1,39 @@
-// simple carousel fallback (currently static but ready for future bikes)
-const track = document.querySelector('.fleet__grid');
-if (track) {
-  track.querySelectorAll('.bike-card').forEach((card, idx) => {
-    card.style.animationDelay = `${idx * 0.05}s`;
+(() => {
+  const priceTable = {
+    '1': { value: 200000, label: '200K IDR' },
+    '3': { value: 1650000, label: '1,65 Mio IDR' },
+    '7': { value: 2750000, label: '2,75 Mio IDR' },
+    '30': { value: 7000000, label: '7 Mio IDR' }
+  };
+
+  document.querySelectorAll('[data-bike-card]').forEach(card => {
+    const select = card.querySelector('select');
+    const priceEl = card.querySelector('[data-price-value]');
+    if (!select || !priceEl) return;
+
+    const updatePrice = () => {
+      const { label } = priceTable[select.value] || priceTable['1'];
+      priceEl.textContent = label;
+    };
+
+    select.addEventListener('change', updatePrice);
+    updatePrice();
   });
-}
+
+  const reservationForm = document.getElementById('reservationForm');
+  if (reservationForm) {
+    reservationForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(reservationForm);
+      const msg = `GET YOUR BIKE%0A` +
+        `Moto : ${data.get('bike')}%0A` +
+        `Durée : ${data.get('duration')}%0A` +
+        `Livraison : ${data.get('delivery')}%0A` +
+        `Date : ${data.get('datetime')}%0A` +
+        `Paiement : ${data.get('payment')}%0A` +
+        `Nom : ${data.get('name')}%0A` +
+        `Notes : ${data.get('notes') || 'Aucune'}`;
+      window.open(`https://wa.me/6281330835407?text=${msg}`, '_blank');
+    });
+  }
+})();
