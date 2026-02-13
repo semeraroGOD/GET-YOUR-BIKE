@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservasi — Get Your Bike</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+  <div class="noise"></div>
+  <header class="site-header site-header--nav">
+    <div class="logo">
+      <img src="../assets/logo.jpg" alt="logo">
+      <div>
+        <span class="label">Miami Vice Rentals</span>
+        <h1>Get Your Bike</h1>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="motos.html">Motor</a>
+      <a class="active" href="reserver.html">Reservasi</a>
+      <a href="paiement.html">Pembayaran</a>
+      <a href="contact.html">WhatsApp</a>
+    </nav>
+    <div class="lang-switch">
+      <a href="../reserver.html">FR</a>
+      <a href="../en/reserver.html">EN</a>
+      <span class="active">ID</span>
+    </div>
+    <a class="cta" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h2>Form kilat</h2>
+      <p>Isi, klik “Kirim ke WhatsApp”, kami konfirmasi &lt;5 menit.</p>
+    </section>
+
+    <section class="form-section">
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-grid">
+          <label>
+            <span>Motor</span>
+            <select name="bike">
+              <option value="Midnight Cruiser 750">Midnight Cruiser 750</option>
+              <option value="Honda CBR Sport">Honda CBR Sport</option>
+              <option value="Kawasaki Ninja Lime">Kawasaki Ninja Lime</option>
+            </select>
+          </label>
+          <label>
+            <span>Durasi</span>
+            <select name="duration">
+              <option value="1 hari">1 hari – 200K IDR</option>
+              <option value="3 hari">3 hari – 1,65 Mio</option>
+              <option value="7 hari">7 hari – 2,75 Mio</option>
+              <option value="30 hari">30 hari – 7 Mio</option>
+            </select>
+          </label>
+          <label>
+            <span>Pengantaran</span>
+            <select name="delivery">
+              <option value="Villa">Villa / rumah</option>
+              <option value="Hotel">Hotel / resort</option>
+              <option value="Pick-up">Ambil sendiri di base kami</option>
+            </select>
+          </label>
+          <label>
+            <span>Tanggal / Jam</span>
+            <input type="text" name="datetime" placeholder="16 Feb · 10.00" required>
+          </label>
+          <label>
+            <span>Metode pembayaran</span>
+            <select name="payment">
+              <option value="Cash IDR">Cash IDR</option>
+              <option value="Transfer lokal">Transfer lokal</option>
+              <option value="Wise / Revolut">Wise / Revolut</option>
+              <option value="Crypto USDT">Crypto (USDT)</option>
+              <option value="Kartu kredit">Kartu kredit</option>
+            </select>
+          </label>
+          <label>
+            <span>Nama</span>
+            <input type="text" name="name" placeholder="Nama kamu" required>
+          </label>
+        </div>
+        <label>
+          <span>Catatan (opsional)</span>
+          <textarea name="notes" rows="4" placeholder="Butuh surf rack, helm tambahan, dll."></textarea>
+        </label>
+        <div class="hero__actions" style="justify-content:flex-start;">
+          <button class="btn btn--pink" type="submit">Kirim ke WhatsApp</button>
+          <a class="btn btn--ghost" href="https://wa.me/6281330835407" target="_blank">Chat dulu</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Get Your Bike · Bali</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

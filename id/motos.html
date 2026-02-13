@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor — Get Your Bike</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+  <div class="noise"></div>
+  <header class="site-header site-header--nav">
+    <div class="logo">
+      <img src="../assets/logo.jpg" alt="logo">
+      <div>
+        <span class="label">Miami Vice Rentals</span>
+        <h1>Get Your Bike</h1>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a class="active" href="motos.html">Motor</a>
+      <a href="reserver.html">Reservasi</a>
+      <a href="paiement.html">Pembayaran</a>
+      <a href="contact.html">WhatsApp</a>
+    </nav>
+    <div class="lang-switch">
+      <a href="../motos.html">FR</a>
+      <a href="../en/motos.html">EN</a>
+      <span class="active">ID</span>
+    </div>
+    <a class="cta" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h2>Pilih mesinmu</h2>
+      <p>Setiap kartu punya pilihan durasi (1 / 3 / 7 / 30 hari). Harga otomatis mengikuti.</p>
+    </section>
+
+    <section class="fleet fleet--selector">
+      <div class="fleet__grid">
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="../assets/bikes/cruiser.jpg" alt="Midnight Cruiser">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Midnight Cruiser 750</h4>
+              <p>Posisi rendah, torsi besar, full black. Dikirim dengan helm jet atau full face.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durasi</label>
+              <select>
+                <option value="1">1 hari</option>
+                <option value="3">3 hari</option>
+                <option value="7">7 hari</option>
+                <option value="30">30 hari</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>Antar gratis</li>
+              <li>Helm pilihan + phone holder</li>
+              <li>Bantuan 24/7</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="../assets/bikes/cbr.jpg" alt="Honda CBR">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Honda CBR Sport</h4>
+              <p>Fairing tajam, knalpot inox, suara garang untuk night ride.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durasi</label>
+              <select>
+                <option value="1">1 hari</option>
+                <option value="3">3 hari</option>
+                <option value="7">7 hari</option>
+                <option value="30">30 hari</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>Antar termasuk</li>
+              <li>Helm full face atau jet</li>
+              <li>Phone holder + gembok</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="bike-card" data-bike-card data-price="200000">
+          <img src="../assets/bikes/ninja.jpg" alt="Kawasaki Ninja">
+          <div class="bike-card__body">
+            <div class="bike-card__top">
+              <h4>Kawasaki Ninja Lime</h4>
+              <p>ABS, keyless, livery pabrikan. Mantap buat nikung di jalur sawah.</p>
+            </div>
+            <div class="selector-row">
+              <label>Durasi</label>
+              <select>
+                <option value="1">1 hari</option>
+                <option value="3">3 hari</option>
+                <option value="7">7 hari</option>
+                <option value="30">30 hari</option>
+              </select>
+            </div>
+            <div class="price-line"><span>Tarif</span><strong data-price-value>200K IDR</strong></div>
+            <ul>
+              <li>ABS + keyless</li>
+              <li>Helm pilihan &amp; holder</li>
+              <li>Antar gratis</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h3>Sudah pilih?</h3>
+      <p>Langkah berikutnya: atur pengantaran + pembayaran di halaman Reservasi.</p>
+      <div class="hero__actions" style="justify-content:center;">
+        <a class="btn btn--pink" href="reserver.html">Saya booking</a>
+        <a class="btn btn--ghost" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Get Your Bike · Bali</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
