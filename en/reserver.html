@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book — Get Your Bike</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body class="page">
+  <div class="noise"></div>
+  <header class="site-header site-header--nav">
+    <div class="logo">
+      <img src="../assets/logo.jpg" alt="logo">
+      <div>
+        <span class="label">Miami Vice Rentals</span>
+        <h1>Get Your Bike</h1>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="motos.html">Bikes</a>
+      <a class="active" href="reserver.html">Book</a>
+      <a href="paiement.html">Payment</a>
+      <a href="contact.html">WhatsApp</a>
+    </nav>
+    <div class="lang-switch">
+      <a href="../reserver.html">FR</a>
+      <span class="active">EN</span>
+    </div>
+    <a class="cta" href="https://wa.me/6281330835407" target="_blank">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <h2>Express form</h2>
+      <p>Fill the fields, hit “Send to WhatsApp” and we confirm within 5 minutes.</p>
+    </section>
+
+    <section class="form-section">
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-grid">
+          <label>
+            <span>Bike</span>
+            <select name="bike">
+              <option value="Midnight Cruiser 750">Midnight Cruiser 750</option>
+              <option value="Honda CBR Sport">Honda CBR Sport</option>
+              <option value="Kawasaki Ninja Lime">Kawasaki Ninja Lime</option>
+            </select>
+          </label>
+          <label>
+            <span>Duration</span>
+            <select name="duration">
+              <option value="1 day">1 day – 200K IDR</option>
+              <option value="3 days">3 days – 1.65 Mio</option>
+              <option value="7 days">7 days – 2.75 Mio</option>
+              <option value="30 days">30 days – 7 Mio</option>
+            </select>
+          </label>
+          <label>
+            <span>Delivery</span>
+            <select name="delivery">
+              <option value="Villa">Villa / house</option>
+              <option value="Hotel">Hotel / resort</option>
+              <option value="Pick-up">Pick-up at our base</option>
+            </select>
+          </label>
+          <label>
+            <span>Date / Time</span>
+            <input type="text" name="datetime" placeholder="16 Feb · 10am" required>
+          </label>
+          <label>
+            <span>Payment</span>
+            <select name="payment">
+              <option value="Cash IDR">Cash IDR</option>
+              <option value="Local transfer">Local transfer</option>
+              <option value="Wise / Revolut">Wise / Revolut</option>
+              <option value="Crypto USDT">Crypto (USDT)</option>
+              <option value="Card">Credit card</option>
+            </select>
+          </label>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+        </div>
+        <label>
+          <span>Notes (optional)</span>
+          <textarea name="notes" rows="4" placeholder="Need surf rack, extra helmet, etc."></textarea>
+        </label>
+        <div class="hero__actions" style="justify-content:flex-start;">
+          <button class="btn btn--pink" type="submit">Send to WhatsApp</button>
+          <a class="btn btn--ghost" href="https://wa.me/6281330835407" target="_blank">Chat first</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Get Your Bike · Bali</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

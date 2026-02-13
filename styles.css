@@ -247,3 +247,22 @@ section.cta { text-align: center; margin: 80px 0 40px; background: rgba(255,79,2
 @media (max-width: 720px) {
   .nav-links { justify-content: center; }
 }
+
+.lang-switch {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.85rem;
+}
+.lang-switch a, .lang-switch span {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.12);
+  text-decoration: none;
+  color: var(--muted);
+}
+.lang-switch .active {
+  background: rgba(255,79,216,0.2);
+  color: var(--text);
+}
+.lang-switch a:hover { color: var(--text); }
